@@ -1,0 +1,79 @@
+* {
+    margin: 0;
+    padding: 0;
+
+}
+
+
+@font-face {
+    font-family: montserrat;
+    src: url(./fonts/Montserrat-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: roboto;
+    src: url(./fonts/Roboto-VariableFont_wdth\,wght.ttf);
+}
+
+header {
+    display: flex;
+    background-color: black;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.right {
+    display: flex;
+    gap: 80px;
+    align-items: center;
+}
+
+.logo {
+    width: 200px;
+}
+
+.logo img {
+    width: 200px;
+}
+
+.secondchild {
+    display: flex;
+    gap: 20px;
+
+}
+
+.secondchild li a {
+    color: white;
+    text-decoration: none;
+    font-family: montserrat;
+
+}
+
+.btns {
+    display: flex;
+    gap: 15px;
+    align-items: center;
+}
+
+.btns button {
+    outline: none;
+    border: none;
+    background-color: transparent;
+    color: white;
+    border: 1px solid white;
+    padding: 15px 20px;
+    border-radius: 50px;
+    font-family: roboto;
+
+}
+
+#btndiff {
+    background-color: red
+}
+
+.red {
+    color: red;
+    background-color: white;
+    padding: 5px;
+    border-radius: 50px;
+}
