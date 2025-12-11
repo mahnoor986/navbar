@@ -1,7 +1,7 @@
 * {
     margin: 0;
     padding: 0;
-
+    box-sizing: border-box;
 }
 
 
@@ -14,6 +14,34 @@
     font-family: roboto;
     src: url(./fonts/Roboto-VariableFont_wdth\,wght.ttf);
 }
+
+@font-face {
+    font-family: futurak;
+    src: url(./fonts/futurak.ttf);
+}
+
+@font-face {
+    font-family: inter;
+    src: url(./fonts/Inter-VariableFont_opsz\,wght.ttf);
+}
+
+@font-face {
+    font-family: lilex;
+    src: url(./fonts/Lilex-VariableFont_wght.ttf);
+}
+
+@font-face {
+    font-family: apercu;
+    src: url(./fonts/apercu_regular_pro.otf);
+}
+
+@font-face {
+    font-family: Poppins;
+    src: url(./fonts/Poppins-Medium.ttf);
+}
+
+
+/* navbar start  */
 
 header {
     display: flex;
@@ -64,16 +92,251 @@ header {
     padding: 15px 20px;
     border-radius: 50px;
     font-family: roboto;
+    font-weight: 500;
+    font-size: small;
 
 }
 
 #btndiff {
-    background-color: red
+    background-color: red;
 }
 
 .red {
     color: red;
     background-color: white;
-    padding: 5px;
+    padding: 5px 5px;
+    border-radius: 50px;
+    font-size: 10px;
+    height: 20px;
+    width: 20px;
+
+
+}
+
+/* navbar end  */
+
+
+
+
+
+/* banner start */
+
+
+.banner {
+    width: 100%;
+}
+
+.banner img {
+    width: 100%;
+}
+
+/* banner end  */
+
+
+
+
+
+/* brand start  */
+
+.brands {
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 200px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 50px;
+}
+
+.container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+
+}
+
+.brands .brandchild1 {
+    text-align: center;
+}
+
+.box1 {
+    width: 20%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.box1 img {
+    width: 100%;
+}
+
+.box1 .boximg {
+    width: 100%;
+
+}
+
+.brandchild1 h1 span {
+    font-family: futurak;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 52px;
+    line-height: 62px;
+}
+
+.brands h1 {
+    font-family: inter;
+    font-size: 52px;
+    font-style: normal;
+    font-weight: 400;
+}
+
+p {
+    display: block;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    unicode-bidi: isolate;
+}
+
+.brands button {
+    outline: none;
+    border: none;
+    background: transparent;
+    padding: 20px 30px;
+    color: white;
+    border: 1px solid white;
     border-radius: 50px;
 }
+
+
+/* brand end  */
+
+
+/* franchise start */
+
+/* islamabad start  */
+.franchise {
+    width: 100%;
+    background-color: black;
+    color: white;
+    padding: 100px 100px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 80px;
+}
+
+.franchise .content {
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.franchise .isb {
+    display: flex;
+    gap: 100px;
+}
+
+.futurak {
+    font-family: futurak;
+    font-style: normal;
+    font-weight: 400;
+    font-size: 40px;
+    line-height: 62px;
+}
+
+.content p {
+    font-family: lilex;
+
+}
+
+.redd {
+    color: red;
+    font-family: apercu;
+    font-style: normal;
+    font-weight: 500;
+    font-size: 16px;
+    line-height: 20px;
+    letter-spacing: 0.48em;
+    text-transform: uppercase;
+    color: #ED1C24;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.buttons {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    padding: 5px 15px;
+    border: 1px solid rgb(255, 255, 255, 0.3);
+    border-radius: 40px;
+    font-family: Poppins;
+    color: #FFFFFF;
+    background-color: transparent;
+    font-size: 13px;
+    margin-top: 50px;
+    height: 50px;
+
+}
+
+.buttons .arrow-icon {
+    font-size: 20px;
+    background-color: white;
+    padding: 0;
+    padding: 5px 5px;
+    height: 30px;
+    width: 30px;
+}
+
+.isb div p {
+    color: grey;
+}
+
+/* islamabad end  */
+
+/* faisalabad start  */
+.faisalabad {
+    display: flex;
+    gap: 100px;
+
+}
+
+.inter {
+    font-family: inter;
+    font-weight: 200;
+}
+
+.faisalabad div p {
+    color: grey;
+}
+
+/* faisalabd end  */
+
+
+/* bahawalpur start */
+.bahawalpur {
+    display: flex;
+    gap: 100px;
+
+}
+
+.inter {
+    font-family: inter;
+}
+
+.bahawalpur div p {
+    color: grey;
+}
+
+
+
+/* bahawalpur end  */
+
+/* franchise end */
