@@ -302,6 +302,7 @@ p {
 
 .isb div p {
     color: grey;
+    font-family: apercu;
 }
 
 /* islamabad end  */
@@ -320,6 +321,7 @@ p {
 
 .faisalabad div p {
     color: grey;
+    font-family: apercu;
 }
 
 /* faisalabd end  */
@@ -338,6 +340,7 @@ p {
 
 .bahawalpur div p {
     color: grey;
+    font-family: apercu
 }
 
 .locate {
@@ -358,35 +361,327 @@ p {
     color: white;
 
 }
-
-.head {
+.express .firstrow h1{
+    font-size: 24px;
+}
+.express .secondrow h1{
+    font-size: 24px;
+}
+.express .thirdrow h1{
+    font-size: 24px;
+}
+.express .fourthrow h1{
+    font-size: 24px;
+}
+.express h1 span{
+    font-size: 24px;
+    margin: 0;
+   margin: 0px 0px 18px;
+}
+.express .redd{
+    font-size: 12px;
+   font-weight: 500;
+   margin: 24px 0px 8px;
+   display: block;
+}
+.express p{
+    color: rgba(255,255,255,0.7);
+    font-family: apercu;
+    margin: 0px 0px 12px;
+}
+.express .head {
     text-align: center;
-    padding: 200px;
+    padding-top: 200px;
+    padding-bottom: 100px;
     font-size: x-large;
+}
+.express button{
+    
+    gap: 10px;
+    padding: 5px 15px;
+    border: 1px solid rgb(255, 255, 255, 0.3);
+    border-radius: 40px;
+    font-family: Poppins;
+    color: #FFFFFF;
+    background-color: transparent;
+    font-size: 13px;
+    margin-top: 10px;
+    margin-bottom: 50px;
+    height: 50px;
+
+}
+.express button span{
+     background-color: white;
+    padding: 0;
+    padding: 8px 9px 6px;
+    height: 30px;
+    width: 30px;
+    border-radius: 30px;
+    font-size: 15px;
+    font-weight: 300;
+
 }
 
 /* firstrow start */
 
 .firstrow {
     display: flex;
+    flex-wrap: wrap;
     justify-content: space-around;
+    
 }
-
+.firstrowimgs{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+}
 /* sargodha start  */
-
+.sargodha{
+   text-align: center;
+}
 /* sargodha end */
 
-/* jhelim start  */
-.jhelum p {
-    word-wrap: break-word;
 
+/* jhelum start  */
+.jhelum {
+  
+text-align: center;
 }
 
-/* jhelim end */
+/* jhelum end */
+
+
+/* faisal town start  */
+.faisaltown{
+    text-align: center;
+}
+
+
+/* faisal town end  */
 
 /* firstrow end */
 
 
 
 
+/* second row start */
+.secondrow{
+    display: flex;
+    flex-wrap: wrap;
+   justify-content: space-around;
+    
+}
+.secondrowimgs{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+}
+/* dha start  */
+.dha{
+    text-align: center;
+}
+/* dha end */
+
+/* bahria town start  */
+.bahriatown{
+    text-align: center;
+}
+/* bahria town end  */
+
+/* gujar khan start  */
+.gujarkhan{
+    text-align: center;
+}
+/* gujar khan end  */
+
+
+/* second row end */
+
+
+
+/* third row start  */
+.thirdrow{
+     display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.thirdrowimgs{
+    width: 350px;
+    height: 250px;
+    object-fit: cover;
+}
+/* lahore start  */
+.lahore{
+   text-align: center;
+}
+
+/* lahore end  */
+
+/* gujrat start  */
+.gujrat{
+   text-align: center;
+}
+/* gujrat end  */
+
+/* sahiwal start  */
+.sahiwal{
+    text-align: center;
+}
+/* sahiwal end  */
+
+
+/* third row end  */
+
+
+
+/* fourth row start  */
+.fourthrow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.fourthrowimg{
+    height: 250px;
+    width: 350px;
+    object-fit: cover;
+}
+/* burewala start  */
+.burewala{
+   text-align: center;
+    
+}
+/* burewala end  */
+
+/* fourth row end  */
+
 /* franchise express end  */
+
+/* franchise village start  */
+
+.villagefranchise{
+    color: white;
+     background-color: rgb(17, 15, 15);
+}
+.gujranwala{
+    display: flex;
+   
+}
+.villagehead{
+    text-align: center;
+    font-size: 35px;
+    margin-bottom: 40px;
+}
+.villagehead h1{
+     font-size: 48px;
+    padding-top: 40px;
+}
+.gujranwalaimg{
+   /* margin: 20px; */
+   width: 0%;
+   width: 100%;
+   padding-bottom: 50px;
+}
+.gujranwala p{
+    color: rgba(255,255,255,0.7);
+    font-family: apercu;
+}
+#green{
+    background-color: #28a745;
+    border: 1px solid #28a745;
+    
+}
+#greenarrow{
+    color: #28a745;
+   
+}
+#greenbtn{
+    font-family: Poppins;
+}
+ #green:hover{
+    background-color: transparent;
+}
+/* franchise village end  */
+
+/* opening soon start  */
+
+.openingsoon{
+    background-color: black;
+    color: white;
+}
+.openingsoon .head{
+    text-align: center;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+.openingsoon .head h1{
+    font-size: 50px;
+}
+.openingsoon .head span{
+    font-size: 26px;
+    font-family: inter;
+    line-height: 31px;
+}
+.openingsoon .firstrow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+
+}
+.openingsoon .secondrow{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 63px;
+}
+.openingsoon .white{
+    background-color: white;
+    color: black;
+    height: 237px;
+    width: 350px;
+    padding: 25px 15px;
+    text-align: center;
+   margin-top: 50px;
+   margin-bottom: 10px;
+   border-radius: 5px;
+}
+.openingsoon .osred{
+    font-size: 10px;
+    margin: 0px;
+    margin: 0px 0px 8px;
+}
+.openingsoon h4 span{
+    font-family: inter;
+    font-size: 24px;
+    font-weight: 600;
+    /* margin: 0px;
+    margin: 0px 8px 0px 0px; */
+}
+.openingsoon h4{
+    font-size: 24px;
+   
+}
+.openingsoon p{
+    font-size: 21px;
+    font-weight: 200;
+   
+}
+.mt-3{
+    margin: 0px;
+    margin: 16px 0px 0px ;
+    line-height: 29px;
+}
+/* opening soon end  */
+
+
+
+/* detials info section start  */
+
+.info{
+    background-color: black;
+    color: white;
+    display: flex;
+}
+
+/* detials info section end  */
