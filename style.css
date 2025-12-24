@@ -39,7 +39,10 @@
     font-family: Poppins;
     src: url(./fonts/Poppins-Medium.ttf);
 }
-
+@font-face {
+    font-family: butler;
+    src: url(./fonts/Butler_Regular.otf);
+}
 
 /* navbar start  */
 
@@ -561,23 +564,27 @@ text-align: center;
 .villagefranchise{
     color: white;
      background-color: rgb(17, 15, 15);
+     width: 100%;
 }
 .gujranwala{
     display: flex;
-   
+   justify-content: center;
+   width: 100%;
+  
 }
 .villagehead{
     text-align: center;
     font-size: 35px;
     margin-bottom: 40px;
+   
 }
 .villagehead h1{
      font-size: 48px;
     padding-top: 40px;
+    
 }
 .gujranwalaimg{
    /* margin: 20px; */
-   width: 0%;
    width: 100%;
    padding-bottom: 50px;
 }
@@ -678,10 +685,111 @@ text-align: center;
 
 /* detials info section start  */
 
-.info{
+footer{
+    background-color: rgb(17, 15, 15);
+    color: rgba(255,255,255,0.7);
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    gap: 100px;
+    font-family: apercu;
+    padding-bottom: 50px;
+    padding-top: 50px;
+    background-image: url(./images/bg-img.webp);
+    background-repeat: no-repeat;
+    background-position: left bottom;
+}
+.footerlogo{
+    width: 80%;
+}
+.footerlogo img{
+    width: 100%;
+}
+.child{
+   width: 15%;
+}
+.given{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.sitelinks{
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+}
+.footerlinks{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+ .footerlinks li{
+    list-style: none;
+   
+ }
+ .footerlinks li a{
+    text-decoration: none;
+ }
+ .contactus{
+    /* display: flex;
+    flex-direction: column; */
+    /* gap: 10px; */
+ }
+ .h4contactus{
+    margin-bottom: 20px;
+ }
+ .contactus h3{
+    color: white;
+ }
+ .followus{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
+ .followicons{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+ }
+ .followicons li{
+    list-style: none;
+ }
+ 
+  .socialicons{
+    display: flex;
+    gap: 10px;
+  }
+ .socialicons i {
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    border-radius: 50%;
+ }
+ footer h4{
+    font-family: butler;
+    color: WHITE;
+ }
+ #tc{
+    text-decoration: none;
+    color: #FFFFFF99;
+ }
+
+ /* copyright start  */
+
+ .copyright{
     background-color: black;
     color: white;
+    height: 4vh;
     display: flex;
-}
+    justify-content: space-between;
+    align-items: center;
+    padding: 0px 100px ;
+ }
+ /* copyright end  */
+
 
 /* detials info section end  */
