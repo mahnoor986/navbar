@@ -585,8 +585,9 @@ text-align: center;
 }
 .gujranwalaimg{
    /* margin: 20px; */
-   width: 100%;
+   /* width: 100%; */
    padding-bottom: 50px;
+   padding-right: 70px;
 }
 .gujranwala p{
     color: rgba(255,255,255,0.7);
